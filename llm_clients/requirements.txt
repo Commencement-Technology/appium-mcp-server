@@ -23,7 +23,7 @@ httpcore==1.0.9
 httplib2==0.22.0
 httpx==0.28.1
 httpx-sse==0.4.0
-idna==3.10
+idna==3.15
 jiter==0.10.0
 lxml==6.0.0
 mcp @ git+https://github.com/modelcontextprotocol/python-sdk.git@d0443a18328a2fc9e87da6feee9130f95c0b37a7
